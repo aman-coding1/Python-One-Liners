@@ -6,5 +6,8 @@ All Python examples are organized in individual files. No folders, no unnecessar
 |:---:|---|---|
 | 01 | Most Frequent Element | [View Code](1_most_frequent.py) |
 | 02 | Reverse a String | [View Code](2_reverse_string.py) |
+| 03 | Merge Dictionary | [View Code](3_merge_dict.py) |
+| 04 | Palindrome | [View Code](4_palindrome.py) |
+| 05 | Remove Duplicates form List | [View Code](5_remove_duplicates.py) |
 
 *More Python tricks will be added regularly!*
