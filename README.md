@@ -9,5 +9,6 @@ All Python examples are organized in individual files. No folders, no unnecessar
 | 03 | Merge Dictionary | [View Code](3_merge_dict.py) |
 | 04 | Palindrome | [View Code](4_palindrome.py) |
 | 05 | Remove Duplicates form List | [View Code](5_remove_duplicates.py) |
+| 06 | Conditional one line | [View Code](6_conditional.py) |
 
 *More Python tricks will be added regularly!*
